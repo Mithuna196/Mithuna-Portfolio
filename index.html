@@ -1,134 +1,420 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mithuna Gollapalli | Cybersecurity & Fullstack Dev</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Lato&display=swap" rel="stylesheet">
-  <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-      background: linear-gradient(135deg, #0d1117 0%, #1c1f2a 100%);
-      color: #f1f5f9;
-      margin: 0;
-      overflow-x: hidden;
-    }
-
-    .video-bg {
-      position: fixed;
-      right: 0;
-      bottom: 0;
-      min-width: 100%;
-      min-height: 100%;
-      z-index: -1;
-      opacity: 0.1;
-      object-fit: cover;
-    }
-
-    .navbar {
-      background-color: rgba(22, 27, 34, 0.9);
-      backdrop-filter: blur(8px);
-    }
-
-    .nav-link {
-      color: #e6edf3;
-      transition: color 0.3s;
-    }
-
-    .nav-link:hover {
-      color: #58a6ff;
-    }
-
-    .section {
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: 3rem;
-      color: #54b5ee;
-      margin-bottom: 20px;
-      animation: fadeIn 2s ease-in-out;
-      display: inline-block;
-    }
-
-    .quote {
-      font-style: italic;
-      font-size: 1.5rem;
-      color: #e0f2fe;
-      font-weight: bold;
-      transition: color 0.3s ease;
-    }
-
-    @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* Animation for name letter hover effect */
-    h1 span {
-      display: inline-block;
-      transition: transform 0.3s ease, color 0.3s ease;
-    }
-
-    h1 span:hover {
-      transform: scale(1.5);
-      color: #ffffff; /* Change to white */
-    }
-
-  </style>
+  <title>Mithuna Gollapalli | Cybersecurity and Cloud Enthusiast</title>
+  <meta name="description" content="Portfolio of Mithuna Gollapalli, an Artificial Intelligence and Data Science graduate and cybersecurity and cloud enthusiast with about 18 months of security internships." />
+  <meta name="author" content="Mithuna Gollapalli" />
+  <meta name="theme-color" content="#fff7e8" />
+  <link rel="canonical" href="https://mithuna196.github.io/Mithuna-Portfolio/" />
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mithuna Gollapalli | Cybersecurity and Cloud Enthusiast" />
+  <meta property="og:description" content="Security operations, vulnerability assessment and AWS security. Experience, projects and certifications." />
+  <meta property="og:url" content="https://mithuna196.github.io/Mithuna-Portfolio/" />
+  <meta property="og:image" content="https://mithuna196.github.io/Mithuna-Portfolio/images/profile.jpg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>document.documentElement.classList.remove('no-js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mithuna Gollapalli",
+    "jobTitle": "Cybersecurity and cloud enthusiast",
+    "url": "https://mithuna196.github.io/Mithuna-Portfolio/",
+    "image": "https://mithuna196.github.io/Mithuna-Portfolio/images/profile.jpg",
+    "alumniOf": "NBKR Institute of Science and Technology",
+    "sameAs": [
+      "https://www.linkedin.com/in/mithuna-gollapalli03/",
+      "https://github.com/Mithuna196",
+      "https://tryhackme.com/p/Mithuna09"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-logoM" viewBox="0 0 48 48"><path d="M9 37V13l15 16 15-16v24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="38" r="2.8" fill="#ff5d73"/><path d="M39 4l1.7 3.6L44.3 9.3 40.7 11 39 14.6 37.3 11 33.7 9.300 37.3 7.600z" fill="#ff5d73"/></symbol>
+    <symbol id="d-star" viewBox="0 0 48 48"><path d="M24 4l5.600 14.200 14.600 1-11.200 9.400 3.600 14.400L24 35.400 11.400 43l3.600-14.400L3.800 19.200l14.600-1z" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="d-spark" viewBox="0 0 48 48"><path d="M24 3c1.200 12 8 19.800 21 21-13 1.200-19.800 9-21 21-1.200-12-8-19.800-21-21 13-1.200 19.800-9 21-21z" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 48 48"><path d="M24 5l15 5v12c0 10-6.5 17-15 21C15.5 39 9 32 9 22V10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M17 24l5 5 9-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-radar" viewBox="0 0 48 48"><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="24" r="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 24l12-12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="24" r="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 48 48"><rect x="6" y="11" width="36" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 15l16 12 16-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+    <symbol id="i-usb" viewBox="0 0 48 48"><rect x="15" y="6" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><rect x="11" y="18" width="26" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="29" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 48 48"><path d="M4 24s8-13 20-13 20 13 20 13-8 13-20 13S4 24 4 24z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="24" r="6" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+    <symbol id="i-db" viewBox="0 0 48 48"><ellipse cx="24" cy="11" rx="14" ry="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 11v26c0 3 6.3 5 14 5s14-2 14-5V11M10 24c0 3 6.3 5 14 5s14-2 14-5" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+    <symbol id="i-train" viewBox="0 0 48 48"><rect x="10" y="7" width="28" height="28" rx="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 22h28" stroke="currentColor" stroke-width="3"/><circle cx="18" cy="29" r="2" fill="currentColor"/><circle cx="30" cy="29" r="2" fill="currentColor"/><path d="M15 43l5-8M33 43l-5-8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 48 48"><path d="M7 7v34h34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="14" y="24" width="6" height="12" rx="1.5" fill="currentColor"/><rect x="24" y="15" width="6" height="21" rx="1.5" fill="currentColor"/><rect x="34" y="20" width="6" height="16" rx="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 48 48"><path d="M8 10h32a3 3 0 013 3v18a3 3 0 01-3 3H22l-9 8v-8H8a3 3 0 01-3-3V13a3 3 0 013-3z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M14 19h20M14 26h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-team" viewBox="0 0 48 48"><circle cx="24" cy="15" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="10" cy="20" r="4.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="38" cy="20" r="4.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 40c0-7 5-12 12-12s12 5 12 12M2 36c0-5 3-8 8-8M46 36c0-5-3-8-8-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 48 48"><path d="M12 43V7M12 8h24l-5 8 5 8H12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 48 48"><rect x="17" y="5" width="14" height="25" rx="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 24c0 8 6 14 14 14s14-6 14-14M24 38v6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 20h36M16 5v9M32 5v9M17 31l5 5 9-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
 
-  <video autoplay muted loop class="video-bg">
-    <source src="videos/background.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
 
-  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="/">
-        <img src="images/logo.png" alt="Logo" style="height: 40px;">
-      </a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li> 
-          <li class="nav-item"><a class="nav-link" href="Education.html">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="Skills.html">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="Internship.html">Internship</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Let's Chat</a></li>
-          
-        </ul>
-      </div>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Mithuna Gollapalli, home"><span class="mono-badge"><svg viewBox="0 0 48 48"><use href="#i-logoM"/></svg></span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <span class="nav-ink" aria-hidden="true"></span>
+        <li><a href="#experience">Work</a></li>
+        <li><a href="#about">Story</a></li>
+        <li><a href="#projects">Builds</a></li>
+        <li><a href="#skills">Expertise</a></li>
+        <li><a href="#leadership">Community</a></li>
+        <li><a href="#certifications">Credentials</a></li>
+        <li><button class="calm-toggle" id="calm" type="button" aria-pressed="false" title="Switch between the playful and the calm look">Calm view</button></li>
+        <li><a class="nav-cta" href="#contact">Let's talk</a></li>
+      </ul>
     </div>
-  </nav>
+  </header>
 
-  <section class="section">
-    <h1>
-      <span>M</span><span>i</span><span>t</span><span>h</span><span>u</span><span>n</span><span>a</span> 
-      <span>G</span><span>o</span><span>l</span><span>l</span><span>a</span><span>p</span><span>a</span><span>l</span><span>l</span><span>i</span>
-    </h1>
-    <p class="quote">"Exploring the Digital World with Cybersecurity, Ethical Hacking, and Full-Stack Development"</p>
-  </section>
+  <main id="main">
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hand reveal" style="--i:1">hello, I'm</p>
+          <h1 class="reveal name" style="--i:1" id="name"><span data-split>Mithuna</span><br /><span class="squiggle" data-split>Gollapalli</span></h1>
+          <p class="tagline reveal" style="--i:2"><span id="type" data-text="Cloud &amp; Cybersecurity Enthusiast"></span><i class="caret"></i></p>
+          <p class="tag-sub reveal" style="--i:2">Passionate about securing systems, and the people who rely on them.</p>
+          <p class="role-line reveal" style="--i:3"><i></i> Open to cloud security, IAM and SOC roles</p>
+          <div class="hero-actions reveal" style="--i:3"><a class="btn btn-ink" href="#contact">Contact me <svg><use href="#i-arrow"/></svg></a></div>
+          <div class="quotes reveal" style="--i:4">
+            <blockquote class="q q-mine"><small>What I believe in</small>Keep learning, keep building, and let your work speak.</blockquote>
+            <blockquote class="q q-deep"><small>On security</small>&ldquo;Security is a process, not a product.&rdquo;<cite>Bruce Schneier</cite></blockquote>
+          </div>
+        </div>
+        <div class="hero-art reveal" style="--i:2">
+          <div class="art-blob" data-depth="-14"></div>
+          <svg class="ring-text" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="circ" d="M200,200 m-176,0 a176,176 0 1,1 352,0 a176,176 0 1,1 -352,0"/></defs><text><textPath href="#circ" textLength="1100" lengthAdjust="spacing">CURIOUS ✦ CONSISTENT ✦ EMPATHETIC ✦ ALWAYS LEARNING ✦ OPTIMISTIC ✦ </textPath></text></svg>
+          <div class="photo-circle" data-depth="12"><img src="images/profile.jpg" alt="Portrait of Mithuna Gollapalli" width="1000" height="1000" fetchpriority="high" /></div>
+          
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about"><i></i></a>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="alt">
+      <svg class="doodle dd3 ink" aria-hidden="true"><use href="#d-spark"/></svg>
+      <div class="container">
+        <div class="sec-head reveal"><h2>My work journey</h2></div>
+
+        <div class="xp reveal">
+          <div class="xp-when"><b>2025 — 2026</b><span>Supraja Technologies</span></div>
+          <div class="xp-body">
+            <article class="xp-card c-yellow">
+              <header><h3>Jr. Security Analyst Intern</h3><span>Sep 2025 – Jul 2026</span></header>
+              <ul>
+                <li>Reviewed security alerts and system and application logs in Splunk to support SOC triage, and escalated issues that needed a closer look.</li>
+                <li>Ran vulnerability assessments on client web applications with Nessus, Acunetix and Burp Suite, and rated findings using CVE and CVSS.</li>
+                <li>Re-tested reported issues after the client applied fixes, to confirm they were resolved.</li>
+                <li>Wrote up each finding with evidence and remediation steps, and tracked it until closure.</li>
+              </ul>
+            </article>
+            <article class="xp-card c-peach">
+              <header><h3>Cyber Security and Ethical Hacking Intern</h3><span>Jan 2025 – Jun 2025</span></header>
+              <ul><li>Practised vulnerability assessment in 10+ Linux and Windows lab environments, working through OWASP Top 10 issues from scanning (Nmap) to reporting.</li></ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="xp reveal">
+          <div class="xp-when"><b>2024</b><span>Airobosoft, Bangalore</span></div>
+          <div class="xp-body">
+            <article class="xp-card c-mint">
+              <header><h3>AI and Machine Learning Intern</h3><span>Jun 2024 – Jul 2024</span></header>
+              <ul><li>Built a driver drowsiness detection system with Python and OpenCV.</li></ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="xp reveal">
+          <div class="xp-when"><b>2023 — 2024</b><span>Supraja Technologies</span></div>
+          <div class="xp-body">
+            <article class="xp-card c-lav">
+              <header><h3>Cyber Security Intern</h3><span>Oct 2023 – Mar 2024</span></header>
+              <ul><li>Worked in a team to build a USB physical-security tool in Python (Tkinter) that uses multi-factor authentication to block unauthorised USB access.</li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <svg class="doodle dd1 coral" aria-hidden="true"><use href="#d-star"/></svg><svg class="doodle dd2 sm" aria-hidden="true"><use href="#d-spark"/></svg>
+      <div class="container narrow">
+        <div class="sec-head reveal"><h2>Who I am</h2></div>
+        <div class="about-glass reveal" id="about-glass">
+          <span class="g-blob g1"></span><span class="g-blob g2"></span><span class="g-blob g3"></span>
+          <div class="about-text">
+            <p class="hand about-hand-in">a little about me</p>
+            <p class="first">I am someone who strongly believes in hard work, consistency, and continuous learning. I always try to surround myself with people who challenge me, inspire me, and help me grow, because being in an environment where I can learn from others is one of the best ways to improve myself.</p>
+            <p>I'm passionate about learning and development, and I try to remain optimistic even when faced with challenges.</p>
+            <p>I would describe myself as an extrovert who also deeply values meaningful conversations and moments of solitude. I consider myself empathetic, and I enjoy learning from new experiences.</p>
+          </div>
+        </div>
+        <div class="photo-strip" id="about-gallery" hidden></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <svg class="doodle dd4 coral" aria-hidden="true"><use href="#d-star"/></svg>
+      <div class="container">
+        <div class="sec-head reveal"><h2>What I've built</h2></div>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button class="pill" data-filter="all" aria-pressed="true">All</button>
+          <button class="pill" data-filter="security" aria-pressed="false">Security</button>
+          <button class="pill" data-filter="ml" aria-pressed="false">ML and data</button>
+          <button class="pill" data-filter="web" aria-pressed="false">Web</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="card c-yellow reveal" data-cat="security">
+            <svg class="card-ico"><use href="#i-shield"/></svg>
+            <div class="kind">Security · Solo</div>
+            <h3>Web Vulnerability Scanner</h3>
+            <p>A desktop tool that checks websites for common vulnerabilities and lists each issue with a CVSS score. Tested on 20+ live sites, and the severity logic was adjusted based on the results.</p>
+            <ul class="tags"><li>Python</li><li>Tkinter</li><li>BeautifulSoup</li><li>CVSS</li></ul>
+          </article>
+          <article class="card c-sky reveal" data-cat="security">
+            <svg class="card-ico"><use href="#i-radar"/></svg>
+            <div class="kind">Security · Solo</div>
+            <h3>ARP Spoofing Detector</h3>
+            <p>Watches ARP traffic on a local network and raises an alert when it sees signs of spoofing.</p>
+            <ul class="tags"><li>Python</li><li>Networking</li><li>ARP</li></ul>
+          </article>
+          <article class="card c-coral reveal" data-cat="security ml">
+            <svg class="card-ico"><use href="#i-mail"/></svg>
+            <div class="kind">Security · ML · Solo</div>
+            <h3>Phishing Email Classifier</h3>
+            <p>A text-classification model that flags phishing emails, with about 70–75% accuracy on test data.</p>
+            <ul class="tags"><li>Python</li><li>Machine learning</li></ul>
+          </article>
+          <article class="card c-lav reveal" data-cat="security">
+            <svg class="card-ico"><use href="#i-usb"/></svg>
+            <div class="kind">Security · Team</div>
+            <h3>USB Physical Security Tool</h3>
+            <p>A multi-factor authentication GUI that blocks unauthorised access to USB drives. Built during my Supraja Technologies internship.</p>
+            <ul class="tags"><li>Python</li><li>Tkinter</li><li>MFA</li></ul>
+          </article>
+          <article class="card c-mint reveal" data-cat="ml">
+            <svg class="card-ico"><use href="#i-eye"/></svg>
+            <div class="kind">ML · Team</div>
+            <h3>Driver Drowsiness Detection</h3>
+            <p>Uses live webcam input and facial landmark detection to spot signs of driver fatigue and trigger an alert.</p>
+            <ul class="tags"><li>Python</li><li>OpenCV</li><li>Machine learning</li></ul>
+          </article>
+          <article class="card c-peach reveal" data-cat="security web">
+            <svg class="card-ico"><use href="#i-db"/></svg>
+            <div class="kind">Security · Solo</div>
+            <h3>Automated SQL Injection Scanner</h3>
+            <p>A Python tool that tests login forms for SQL injection with common payloads and produces a structured vulnerability report.</p>
+            <ul class="tags"><li>Python</li><li>SQL injection</li></ul>
+          </article>
+          <article class="card c-sky reveal" data-cat="web">
+            <svg class="card-ico"><use href="#i-train"/></svg>
+            <div class="kind">Web · Team</div>
+            <h3>Online Railway Reservation System</h3>
+            <p>A web application where users search trains, book tickets and view their booking history, and admins manage schedules and reservations.</p>
+            <ul class="tags"><li>Web application</li><li>SQL</li></ul>
+          </article>
+          <article class="card c-yellow reveal" data-cat="ml">
+            <svg class="card-ico"><use href="#i-chart"/></svg>
+            <div class="kind">Data · Solo</div>
+            <h3>Kaggle Data Analytics Dashboard</h3>
+            <p>Interactive Power BI dashboards built on Kaggle datasets to track KPIs and show trends.</p>
+            <ul class="tags"><li>Power BI</li><li>Kaggle</li></ul>
+          </article>
+        </div>
+        <div class="more"><a class="btn btn-ink" href="https://github.com/Mithuna196" target="_blank" rel="noopener">More on GitHub <svg><use href="#i-arrow"/></svg></a></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="alt">
+      <div class="container">
+        <div class="sec-head reveal"><h2>Technical expertise</h2></div>
+        <div class="skills-grid">
+          <div class="skill-group reveal c-yellow"><h3>Security operations</h3>
+            <ul class="chips"><li>Splunk</li><li>Log analysis</li><li>Alert investigation</li><li>Brute-force detection</li><li>Incident triage and escalation</li></ul></div>
+          <div class="skill-group reveal c-coral"><h3>Vulnerability assessment</h3>
+            <ul class="chips"><li>Nessus</li><li>Acunetix</li><li>Burp Suite</li><li>Nmap</li><li>OWASP ZAP</li><li>OWASP Top 10</li><li>CVE / CVSS rating</li><li>Re-testing</li></ul></div>
+          <div class="skill-group reveal c-sky"><h3>Cloud (AWS)</h3>
+            <ul class="chips"><li>IAM</li><li>EC2</li><li>S3</li><li>CloudWatch</li><li>CloudTrail</li></ul></div>
+          <div class="skill-group reveal c-mint"><h3>Networking and systems</h3>
+            <ul class="chips"><li>OSI model</li><li>TCP/IP</li><li>DNS</li><li>HTTP / HTTPS</li><li>Subnetting</li><li>Wireshark</li><li>Linux</li><li>Kali Linux</li><li>Windows</li></ul></div>
+          <div class="skill-group reveal c-lav"><h3>Programming</h3>
+            <ul class="chips"><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+          <div class="skill-group reveal c-peach"><h3>Reporting and data</h3>
+            <ul class="chips"><li>Security reporting and documentation</li><li>Findings with evidence and remediation steps</li><li>Tracking to closure</li><li>Power BI</li></ul></div>
+        </div>
+        <p class="learning reveal"><span class="hand">now learning</span> AWS Certified Cloud Practitioner, Terraform and Docker.</p>
+
+        <div class="sec-head sub reveal"><h2>How I work</h2></div>
+        <div class="soft-grid" id="soft-grid">
+          <div class="soft reveal c-yellow"><svg><use href="#i-chat"/></svg><h3>Good communication</h3><p>I write clear findings with evidence and fix steps, and I explain technical ideas in simple words.</p></div>
+          <div class="soft reveal c-sky"><svg><use href="#i-team"/></svg><h3>Team management and adaptability</h3><p>I have worked across security operations, vulnerability assessment and machine learning, and I pick up new tools and teams quickly.</p></div>
+          <div class="soft reveal c-coral"><svg><use href="#i-flag"/></svg><h3>Leadership</h3><p>Elected Secretary of IEEE Women in Engineering at NBKR and Student Network Member for the IEEE Hyderabad Section.</p></div>
+          <div class="soft reveal c-mint"><svg><use href="#i-mic"/></svg><h3>Speaking and connecting with people</h3><p>I love mentoring younger students and meeting new people through IEEE and mentoring programmes.</p></div>
+          <div class="soft reveal c-lav"><svg><use href="#i-cal"/></svg><h3>Event planning and management</h3><p>Part of the team behind Student Section Congress 2025 (1,500+ students) and organiser of NEXUSVERSE 2K24 (300+ participants).</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section id="leadership">
+      <svg class="doodle dd5 ink" aria-hidden="true"><use href="#d-star"/></svg><svg class="doodle dd6 sm" aria-hidden="true"><use href="#d-spark"/></svg>
+      <div class="container">
+        <div class="sec-head reveal"><h2>Leadership and community</h2></div>
+        <p class="sec-lead reveal">Security is a team sport, and these are the teams that shaped me.</p>
+        <p class="sec-intro reveal">Code and consoles are only half the story. Each role below taught me something a lab never could: how to plan, listen, speak up and take responsibility. Here is what each organisation is, and what I did there.</p>
+
+        <div class="org-grid">
+          <article class="org c-yellow reveal">
+            <span class="org-role">Student Network Member (elected)</span>
+            <span class="org-logo"><img src="images/logos/ieee.svg" alt="IEEE logo" width="46" height="46"></span><h3>IEEE Hyderabad Section</h3>
+            <p class="about-org"><b>The organisation.</b> IEEE is the world's largest professional organisation for advancing technology for humanity. The Hyderabad Section is its local unit, which connects student branches across the region.</p>
+            <p><b>What I did.</b> I was part of the team that ran Student Section Congress 2025 at Osmania University, which brought together 1,500+ students from 35+ colleges.</p>
+          </article>
+          <article class="org c-coral reveal">
+            <span class="org-role">Secretary (elected)</span>
+            <span class="org-logo wie" id="wie-logo"><img src="images/logos/ieee.svg" alt="IEEE logo" width="46" height="46"><b>WIE</b></span><h3>IEEE Women in Engineering, NBKR</h3>
+            <p class="about-org"><b>The organisation.</b> IEEE Women in Engineering is a global network within IEEE that supports women engineers and scientists, with affinity groups in student branches. Student branch groups like ours are run by student officers and organise local events, networking and outreach.</p>
+            <p><b>What I did.</b> As Secretary of our college group, I helped organise technical events and activities for students.</p>
+          </article>
+          <article class="org c-mint reveal">
+            <span class="org-role">Organizer</span>
+            <span class="org-logo"><img src="images/logos/ieee.svg" alt="IEEE logo" width="46" height="46"></span><h3>NEXUSVERSE 2K24 and 2.0</h3>
+            <p class="about-org"><b>The event.</b> A technical event for students run by the IEEE student community at NBKR Institute.</p>
+            <p><b>What I did.</b> I was on the organising team for an event with 300+ student participants.</p>
+          </article>
+          <article class="org c-sky reveal">
+            <span class="org-role">Campus Ambassador and mentee</span>
+            <span class="org-logo"><img src="images/logos/ieee.svg" alt="IEEE logo" width="46" height="46"></span><h3>IEEE India Council</h3>
+            <p class="about-org"><b>The organisation.</b> The IEEE India Council coordinates IEEE activities across the sections in India.</p>
+            <p><b>What I did.</b> I served as a Campus Ambassador for a voter engagement programme, and took part as a mentee in the IEEE Student Mentorship Program 2024.</p>
+          </article>
+          <article class="org c-lav reveal">
+            <span class="org-role">Mentee</span>
+            <h3>Infosys Springboard: Pragati, Cohort 3</h3>
+            <p class="about-org"><b>The programme.</b> "Pragati: Path to Future" is a structured learning and mentorship programme for women, covering career readiness, skills, communication and leadership.</p>
+            <p><b>What I did.</b> I took part as a mentee in Cohort 3.</p>
+          </article>
+          <article class="org c-peach reveal">
+            <span class="org-role">Mentor</span>
+            <h3>Teaching and mentoring</h3>
+            <p><b>What I do.</b> I like helping younger students take their first steps in cybersecurity. I also received a badminton award at college.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="alt">
+      <div class="container">
+        <div class="sec-head reveal"><h2>Credentials and learning</h2></div>
+        <ul class="cert-list reveal">
+          <li class="c-yellow"><b>AWS Certified Cloud Practitioner</b><span>In progress · exam preparation</span></li>
+          <li class="c-sky"><b>Amazon S3: Getting Started</b><span>AWS Training and Certification · Oct 2026</span></li>
+          <li class="c-coral"><b>Introduction to AWS Identity and Access Management (IAM)</b><span>AWS Training and Certification · Sep 2026</span></li>
+          <li class="c-mint"><b>Introduction to Splunk</b><span>Splunk</span></li>
+          <li class="c-lav"><b>TryHackMe: Pre Security path, Advent of Cyber 2025</b><span><a href="https://tryhackme.com/p/Mithuna09" target="_blank" rel="noopener">tryhackme.com/p/Mithuna09</a></span></li>
+          <li class="c-peach"><b>Privacy and Security in Online Social Media</b><span>NPTEL</span></li>
+        </ul>
+        <div class="research reveal">
+          <div class="research-copy">
+            <p class="hand">keep exploring</p>
+            <h3>Open source and research learning</h3>
+            <p>I learn in the open: hands-on TryHackMe rooms such as Introduction to EDR, Humans as Attack Vectors, and emerging threats and SOC response. I share my progress on <a href="https://www.linkedin.com/in/mithuna-gollapalli03/" target="_blank" rel="noopener">LinkedIn</a> and my code on <a href="https://github.com/Mithuna196" target="_blank" rel="noopener">GitHub</a>.</p>
+          </div>
+          <div class="research-stats"><div><b>Path</b><span>TryHackMe Pre Security</span></div><div><b>CTF</b><span>Advent of Cyber 2025</span></div><div><b>SOC</b><span>Apprentice badge earned</span></div></div>
+        </div>
+        <div class="cert-gallery" id="cert-gallery" hidden>
+          <h3 class="sub">Certificates and recognition</h3>
+          <p class="sub-note">Tap one to see it larger.</p>
+          <div class="gallery-grid" id="cert-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <svg class="doodle dd7 coral" aria-hidden="true"><use href="#d-star"/></svg><svg class="doodle dd8 ink sm" aria-hidden="true"><use href="#d-spark"/></svg>
+      <div class="container narrow">
+        <div class="sec-head reveal"><p class="hand">from there to here, and beyond</p><h2 class="long">Where I started, where I'm going</h2></div>
+        <ol class="timeline">
+          <li class="tl c-peach reveal">
+            <span class="tl-dot"><i></i></span>
+            <div class="tl-card"><p class="tl-when">The start · 2018 – 2019</p><h3>Secondary School (Class X)</h3><p>SriRama Krishna Vidyalayam</p><span class="tl-chip">CGPA 10 / 10</span></div>
+          </li>
+          <li class="tl c-mint reveal">
+            <span class="tl-dot"><i></i></span>
+            <div class="tl-card"><p class="tl-when">The base · 2019 – 2021</p><h3>Intermediate (Class XII)</h3><p>Narayana Junior College, Tirupati</p><span class="tl-chip">816 / 1000</span></div>
+          </li>
+          <li class="tl c-lav reveal">
+            <span class="tl-dot"><i></i></span>
+            <div class="tl-card"><p class="tl-when">The craft · 2021 – 2025</p><h3>B.Tech in Artificial Intelligence and Data Science</h3><p>NBKR Institute of Science and Technology</p><span class="tl-chip">CGPA 8.31 / 10</span></div>
+          </li>
+          <li class="tl c-yellow reveal">
+            <span class="tl-dot"><i></i></span>
+            <div class="tl-card"><p class="tl-when">Right now · Today</p><h3>Learning and building every day</h3><p>AWS Certified Cloud Practitioner, Terraform and Docker, alongside hands-on security practice.</p><span class="tl-chip">In progress</span></div>
+          </li>
+          <li class="tl tl-next c-sky reveal">
+            <span class="tl-dot"><i></i></span>
+            <div class="tl-card"><p class="tl-when">What's next</p><h3>Cloud security, IAM and SOC</h3><p>Growing into a role where I can protect cloud accounts and the people who depend on them.</p><span class="tl-chip">Where I'm going</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="hand">let's talk</p>
+          <h2>Let's talk about how I can contribute to your team.</h2>
+          <p class="contact-sub">I am looking for opportunities in cloud security, IAM and SOC. If you have a role in mind or would simply like to connect, I would be glad to hear from you.</p>
+          <div class="contact-actions">
+            <a class="btn btn-ink" href="mailto:gollapallimithuna@gmail.com">Send me an email <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/mithuna-gollapalli03/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Mithuna196" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://tryhackme.com/p/Mithuna09" target="_blank" rel="noopener">TryHackMe</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container"><span>&copy; <span id="year">2026</span> Mithuna Gollapalli</span><a href="#home">Back to top</a></div>
+  </footer>
+
+  <!-- lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-x" id="lb-x" aria-label="Close">&times;</button>
+    <img id="lb-img" alt="" />
+    <p id="lb-cap"></p>
+  </div>
+
+  <script src="assets/js/gallery.js"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
